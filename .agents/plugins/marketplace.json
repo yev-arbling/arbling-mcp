@@ -1,0 +1,44 @@
+{
+  "name": "arbling-mcp",
+  "interface": {
+    "displayName": "Arbling Official Plugins"
+  },
+  "plugins": [
+    {
+      "name": "arbling",
+      "source": {
+        "source": "local",
+        "path": "./plugins/arbling"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "arbling-blog",
+      "source": {
+        "source": "local",
+        "path": "./plugins/arbling-blog"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    },
+    {
+      "name": "arbling-beacon",
+      "source": {
+        "source": "local",
+        "path": "./plugins/arbling-beacon"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_USE"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

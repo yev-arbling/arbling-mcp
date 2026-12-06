@@ -1,0 +1,14 @@
+{
+  "name": "arbling",
+  "version": "1.0.0",
+  "description": "Read your Arbling account: your connected site, your AI visibility audits and finished PDF reports, audit options, and saved blog articles.",
+  "author": {
+    "name": "Arbling Inc.",
+    "email": "hi@arbling.com",
+    "url": "https://arbling.com"
+  },
+  "homepage": "https://arbling.com",
+  "repository": "https://github.com/yev-arbling/arbling-mcp",
+  "privacyPolicyUrl": "https://arbling.com/privacy",
+  "license": "Apache-2.0"
+}

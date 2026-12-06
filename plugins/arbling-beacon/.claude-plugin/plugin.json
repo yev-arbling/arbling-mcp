@@ -1,0 +1,14 @@
+{
+  "name": "arbling-beacon",
+  "version": "1.0.0",
+  "description": "Read your store's AI traffic: AI agents, AI referrals, crawlers, blog traffic and AI-touched deals using your ARBLING_BEACON_KEY.",
+  "author": {
+    "name": "Arbling Inc.",
+    "email": "hi@arbling.com",
+    "url": "https://arbling.com"
+  },
+  "homepage": "https://arbling.com",
+  "repository": "https://github.com/yev-arbling/arbling-mcp",
+  "privacyPolicyUrl": "https://arbling.com/privacy",
+  "license": "Apache-2.0"
+}

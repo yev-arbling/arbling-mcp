@@ -1,0 +1,46 @@
+{
+  "name": "arbling-blog",
+  "version": "1.0.0",
+  "description": "Run your Arbling blog setup, get buyer topics from Google Search Console, order articles from your workspace allowance, approve revisions, and create WordPress drafts.",
+  "author": {
+    "name": "Arbling Inc.",
+    "email": "hi@arbling.com",
+    "url": "https://arbling.com"
+  },
+  "homepage": "https://arbling.com",
+  "repository": "https://github.com/yev-arbling/arbling-mcp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "arbling",
+    "ai-visibility",
+    "seo",
+    "ecommerce",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Arbling Blog",
+    "shortDescription": "Blog setup and article drafts",
+    "longDescription": "Connect your Arbling workspace's blog engine to run the seven-question blog onboarding, inspect buyer topics backed by your Google Search Console queries, order articles from your workspace allowance, read and approve revisions, and create first WordPress drafts.",
+    "developerName": "Arbling Inc.",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://arbling.com",
+    "supportURL": "https://arbling.com/contact",
+    "privacyPolicyURL": "https://arbling.com/privacy",
+    "termsOfServiceURL": "https://arbling.com/terms",
+    "defaultPrompt": [
+      "Check my Arbling blog onboarding status and starter topics.",
+      "Show buyer topics from my Google Search Console import.",
+      "Read my latest ready blog article revision."
+    ],
+    "brandColor": "#007AFF",
+    "composerIcon": "./assets/composer-icon.svg",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}

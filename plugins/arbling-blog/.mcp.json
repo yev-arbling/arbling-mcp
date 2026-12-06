@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "arbling-blog": {
+      "type": "http",
+      "url": "https://api.arbling.com/api/mcp/blog"
+    }
+  }
+}

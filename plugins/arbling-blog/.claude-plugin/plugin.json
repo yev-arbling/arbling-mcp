@@ -1,0 +1,14 @@
+{
+  "name": "arbling-blog",
+  "version": "1.0.0",
+  "description": "Run your Arbling blog setup, get buyer topics from Google Search Console, order articles from your workspace allowance, approve revisions, and create WordPress drafts.",
+  "author": {
+    "name": "Arbling Inc.",
+    "email": "hi@arbling.com",
+    "url": "https://arbling.com"
+  },
+  "homepage": "https://arbling.com",
+  "repository": "https://github.com/yev-arbling/arbling-mcp",
+  "privacyPolicyUrl": "https://arbling.com/privacy",
+  "license": "Apache-2.0"
+}

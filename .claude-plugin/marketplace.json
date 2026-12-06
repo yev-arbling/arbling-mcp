@@ -1,0 +1,25 @@
+{
+  "name": "arbling-mcp",
+  "description": "Official Arbling MCP plugins for Claude Code: connect your Arbling workspace, blog engine, Google Search Console topics, and AI traffic beacon.",
+  "owner": {
+    "name": "Arbling Inc.",
+    "email": "hi@arbling.com"
+  },
+  "plugins": [
+    {
+      "name": "arbling",
+      "source": "./plugins/arbling",
+      "description": "Official Arbling account connector: read your connected site, AI visibility audits, finished PDF reports, and saved blog articles via OAuth."
+    },
+    {
+      "name": "arbling-blog",
+      "source": "./plugins/arbling-blog",
+      "description": "Official Arbling Blog connector: run blog setup, pull Google Search Console buyer topics, order articles from your workspace allowance, approve revisions, and create WordPress drafts via OAuth."
+    },
+    {
+      "name": "arbling-beacon",
+      "source": "./plugins/arbling-beacon",
+      "description": "Official Arbling Beacon connector: read AI crawler visits, AI referrals, blog traffic, and AI-touched deals with your Beacon read key."
+    }
+  ]
+}
