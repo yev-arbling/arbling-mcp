@@ -1,6 +1,6 @@
 # Arbling Beacon (`arbling-beacon`)
 
-Connect your Arbling Beacon read key (ARBLING_BEACON_KEY) to inspect AI shopping agents, AI referrals, verified AI crawlers, blog traffic, and AI-touched deals for your store.
+Connect your Arbling Beacon read key (ARBLING_BEACON_READ) to inspect AI shopping agents, AI referrals, verified AI crawlers, blog traffic, and AI-touched deals for your store.
 
 ## One-Step Install in Claude Code
 

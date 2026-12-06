@@ -1,7 +1,7 @@
 {
   "name": "arbling-beacon",
   "version": "1.0.0",
-  "description": "Read your store's AI traffic: AI agents, AI referrals, crawlers, blog traffic and AI-touched deals using your ARBLING_BEACON_KEY.",
+  "description": "Read your store's AI traffic: AI agents, AI referrals, crawlers, blog traffic and AI-touched deals using your ARBLING_BEACON_READ variable.",
   "author": {
     "name": "Arbling Inc.",
     "email": "hi@arbling.com",
@@ -21,7 +21,7 @@
   "interface": {
     "displayName": "Arbling Beacon",
     "shortDescription": "Read your store's AI traffic",
-    "longDescription": "Connect your Arbling Beacon read key (ARBLING_BEACON_KEY) to inspect AI shopping agents, AI referrals, verified AI crawlers, blog traffic, and AI-touched deals for your store.",
+    "longDescription": "Connect your Arbling Beacon read key (ARBLING_BEACON_READ) to inspect AI shopping agents, AI referrals, verified AI crawlers, blog traffic, and AI-touched deals for your store.",
     "developerName": "Arbling Inc.",
     "category": "Productivity",
     "capabilities": [

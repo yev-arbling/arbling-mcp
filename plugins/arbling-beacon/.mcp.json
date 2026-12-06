@@ -4,7 +4,7 @@
       "type": "http",
       "url": "https://api.arbling.com/mcp/beacon",
       "headers": {
-        "Authorization": "Bearer ${ARBLING_BEACON_KEY}"
+        "Authorization": "Bearer ${ARBLING_BEACON_READ}"
       }
     }
   }

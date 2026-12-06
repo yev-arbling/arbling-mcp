@@ -8,7 +8,7 @@ Official native plugin marketplace for **Claude Code** and **OpenAI Codex**, con
 |---|---|---|---|
 | `arbling` | `https://api.arbling.com/api/mcp/account` | Browser OAuth (or `account:read` key) | Read your connected site, AI visibility audits, finished PDF reports, audit options, and saved blog articles |
 | `arbling-blog` | `https://api.arbling.com/api/mcp/blog` | Browser OAuth (or `blog:read` / `blog:write` key) | Run 7-question blog setup, pull buyer topics from Google Search Console, order articles from your workspace allowance, approve revisions, and create WordPress drafts |
-| `arbling-beacon` | `https://api.arbling.com/mcp/beacon` | `ARBLING_BEACON_KEY` env var | Read AI shopping agents, AI referrals, verified crawlers, blog traffic, and AI-touched deals |
+| `arbling-beacon` | `https://api.arbling.com/mcp/beacon` | `ARBLING_BEACON_READ` env var | Read AI shopping agents, AI referrals, verified crawlers, blog traffic, and AI-touched deals |
 
 ---
 
