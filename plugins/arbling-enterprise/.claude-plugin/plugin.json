@@ -1,0 +1,14 @@
+{
+  "name": "arbling-enterprise",
+  "version": "1.0.0",
+  "description": "Offline-first Arbling Enterprise operator skill and project-scoped staff OAuth connector for single-order audits and read-only Shortlist & Demand Signals snapshots.",
+  "author": {
+    "name": "Arbling Inc.",
+    "email": "hi@arbling.com",
+    "url": "https://arbling.com"
+  },
+  "homepage": "https://arbling.com",
+  "repository": "https://github.com/yev-arbling/arbling-mcp",
+  "privacyPolicyUrl": "https://arbling.com/privacy",
+  "license": "Apache-2.0"
+}

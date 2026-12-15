@@ -1,0 +1,34 @@
+# Fictional saved-data project template (illustrative example only — zero real client data, zero secrets)
+schema_version: "arbling_enterprise_project/1"
+
+project:
+  project_id: "proj_example_outdoor_01"
+  label: "Example Outdoor Equipment — Mowers"
+  brand_domain: "acme-outdoor.example"
+  allowed_domains:
+    - "acme-outdoor.example"
+  vertical: "manufacturing"
+  product_line: "mowers"
+
+markets:
+  - country: "CA"
+    language: "en"
+    locale: "CA-EN"
+  - country: "CA"
+    language: "fr"
+    locale: "CA-FR"
+
+roster:
+  client_names:
+    - "Acme Outdoor"
+    - "Acme Mowers"
+  named_rivals:
+    - "Rival Lawn Co"
+    - "NorthField Turf"
+    - "GreenRidge Equipment"
+
+# Optional live OAuth connector (zero tokens or secrets in this file)
+mcp:
+  endpoint: "https://api.arbling.com/api/mcp/enterprise"
+  auth_mode: "oauth2_pkce_s256"
+  require_estimate_before_start: true

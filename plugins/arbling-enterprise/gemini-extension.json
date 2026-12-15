@@ -1,0 +1,12 @@
+{
+  "name": "arbling-enterprise",
+  "version": "1.0.0",
+  "description": "Offline-first Arbling Enterprise operator skill and project-scoped staff OAuth connector for single-order audits and read-only Shortlist & Demand Signals snapshots.",
+  "mcpServers": {
+    "arbling-enterprise": {
+      "type": "http",
+      "url": "https://api.arbling.com/api/mcp/enterprise"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
