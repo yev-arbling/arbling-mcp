@@ -1,0 +1,14 @@
+{
+  "name": "arbling-enterprise",
+  "version": "1.0.0",
+  "description": "Staff-scoped Arbling Enterprise connector: inspect project-bound Pre-Purchase Shortlist & Demand Signals snapshots, Stage-3 Action Boards, and run budget-confirmed single staff audits via OAuth.",
+  "author": {
+    "name": "Arbling Inc.",
+    "email": "hi@arbling.com",
+    "url": "https://arbling.com"
+  },
+  "homepage": "https://arbling.com/enterprise",
+  "repository": "https://github.com/yev-arbling/arbling-mcp",
+  "privacyPolicyUrl": "https://arbling.com/privacy",
+  "license": "Apache-2.0"
+}

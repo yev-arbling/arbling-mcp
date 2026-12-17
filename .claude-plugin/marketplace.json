@@ -20,6 +20,11 @@
       "name": "arbling-beacon",
       "source": "./plugins/arbling-beacon",
       "description": "Official Arbling Beacon connector: read AI crawler visits, AI referrals, blog traffic, and AI-touched deals with your Beacon read key."
+    },
+    {
+      "name": "arbling-enterprise",
+      "source": "./plugins/arbling-enterprise",
+      "description": "Staff-scoped Arbling Enterprise connector: inspect project-bound Pre-Purchase Shortlist & Demand Signals snapshots, Stage-3 Action Boards, and run budget-confirmed single staff audits via OAuth."
     }
   ]
 }

@@ -1,0 +1,46 @@
+{
+  "name": "arbling-enterprise",
+  "version": "1.0.0",
+  "description": "Staff-scoped Arbling Enterprise connector: inspect project-bound Pre-Purchase Shortlist & Demand Signals snapshots, Stage-3 Action Boards, and run budget-confirmed single staff audits via OAuth.",
+  "author": {
+    "name": "Arbling Inc.",
+    "email": "hi@arbling.com",
+    "url": "https://arbling.com"
+  },
+  "homepage": "https://arbling.com/enterprise",
+  "repository": "https://github.com/yev-arbling/arbling-mcp",
+  "license": "Apache-2.0",
+  "keywords": [
+    "arbling",
+    "enterprise",
+    "demand-signals",
+    "ai-visibility",
+    "mcp"
+  ],
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "Arbling Enterprise",
+    "shortDescription": "Enterprise pilot & audit tools",
+    "longDescription": "Connect as an authorized Arbling staff member to inspect one consented Enterprise project's Pre-Purchase Shortlist & Demand Signals weekly snapshot, calibration status, and Stage-3 Action Board, or estimate and run a single budget-confirmed staff audit.",
+    "developerName": "Arbling Inc.",
+    "category": "Productivity",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "websiteURL": "https://arbling.com/enterprise",
+    "supportURL": "https://arbling.com/contact",
+    "privacyPolicyURL": "https://arbling.com/privacy",
+    "termsOfServiceURL": "https://arbling.com/terms",
+    "defaultPrompt": [
+      "Read the bound project's Pre-Purchase Shortlist & Demand Signals snapshot.",
+      "Show the Stage-3 Action Board for this Enterprise project.",
+      "Estimate the calls and USD budget cap for one staff audit before starting."
+    ],
+    "brandColor": "#007AFF",
+    "composerIcon": "./assets/composer-icon.svg",
+    "logo": "./assets/logo.png",
+    "screenshots": []
+  }
+}
