@@ -1,7 +1,7 @@
 {
   "name": "arbling-blog",
   "version": "1.0.0",
-  "description": "Run your Arbling blog setup, get buyer topics from Google Search Console, order articles from your workspace allowance, approve revisions, and create WordPress drafts.",
+  "description": "Run your Arbling blog setup, get buyer topics from Google Search Console, order articles from your workspace allowance (monthly plan grants or, for eligible workspaces, one-off Article packs purchased in the Arbling cabinet), approve revisions, and create WordPress drafts.",
   "author": {
     "name": "Arbling Inc.",
     "email": "hi@arbling.com",
