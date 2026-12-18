@@ -14,7 +14,7 @@
     {
       "name": "arbling-blog",
       "source": "./plugins/arbling-blog",
-      "description": "Official Arbling Blog connector: run blog setup, pull Google Search Console buyer topics, order articles from your workspace allowance, approve revisions, and create WordPress drafts via OAuth."
+      "description": "Official Arbling Blog connector: run blog setup, pull Google Search Console buyer topics, order articles from your workspace allowance (monthly plan grants or one-off Article Token Packs purchased in the Arbling cabinet — no monthly subscription required), approve revisions, and create WordPress drafts via OAuth."
     },
     {
       "name": "arbling-beacon",

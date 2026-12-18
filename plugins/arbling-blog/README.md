@@ -1,6 +1,6 @@
 # Arbling Blog (`arbling-blog`)
 
-Connect your Arbling workspace's blog engine to run the seven-question blog onboarding, inspect buyer topics backed by your Google Search Console queries, order articles from your workspace allowance, read and approve revisions, and create first WordPress drafts.
+Connect your Arbling workspace's blog engine to run the seven-question blog onboarding, inspect buyer topics backed by your Google Search Console queries, order articles from your workspace allowance (monthly plan grants or one-off Article Token Packs purchased in the [Arbling cabinet](https://arbling.com/app/blog) — no monthly subscription required), read and approve revisions, and create first WordPress drafts.
 
 ## One-Step Install in Claude Code
 
@@ -24,6 +24,7 @@ codex plugin add arbling-blog@arbling-mcp
 
 ## Links
 
+- Blog Cabinet & Article Token Packs: <https://arbling.com/app/blog>
 - Documentation: <https://arbling.com/help/connect-ai-assistant>
 - Privacy Policy: <https://arbling.com/privacy>
 - Terms of Service: <https://arbling.com/terms>
