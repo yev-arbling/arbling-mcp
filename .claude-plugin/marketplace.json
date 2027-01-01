@@ -9,12 +9,12 @@
     {
       "name": "arbling",
       "source": "./plugins/arbling",
-      "description": "Official Arbling account connector: read your connected site, AI visibility audits, finished PDF reports, and saved blog articles via OAuth."
+      "description": "Read your connected site, your audits, their finished PDF reports and your saved blog articles. Six read-only tools, sign-in in the browser."
     },
     {
       "name": "arbling-blog",
       "source": "./plugins/arbling-blog",
-      "description": "Official Arbling Blog connector: run blog setup, pull Google Search Console buyer topics, order articles from your workspace allowance (monthly plan grants or, for eligible workspaces, one-off Article packs purchased in the Arbling cabinet), approve revisions, and create WordPress drafts via OAuth."
+      "description": "Read where your blog setup stands, your starter articles, buyer questions from your Google searches and the text of an article that is ready. Signed in from Claude: five read-only tools. Setting up, ordering and approving need a blog key from the dashboard, WordPress drafts a switch of their own on that key."
     },
     {
       "name": "arbling-beacon",
