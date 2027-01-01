@@ -2,7 +2,7 @@
   "mcpServers": {
     "arbling": {
       "type": "http",
-      "url": "https://api.arbling.com/api/mcp/account"
+      "url": "https://api.arbling.com/api/mcp/account/read"
     }
   }
 }

@@ -1,7 +1,7 @@
 {
   "name": "arbling-blog",
-  "version": "1.0.0",
-  "description": "Run your Arbling blog setup, get buyer topics from Google Search Console, order articles from your workspace allowance (monthly plan grants or, for eligible workspaces, one-off Article packs purchased in the Arbling cabinet), approve revisions, and create WordPress drafts.",
+  "version": "1.0.1",
+  "description": "Read your Arbling blog in the chat: where the setup stands, your starter articles, buyer questions from your Google searches and the text of an article that is ready.",
   "author": {
     "name": "Arbling Inc.",
     "email": "hi@arbling.com",
@@ -10,5 +10,6 @@
   "homepage": "https://arbling.com",
   "repository": "https://github.com/yev-arbling/arbling-mcp",
   "privacyPolicyUrl": "https://arbling.com/privacy",
-  "license": "Apache-2.0"
+  "license": "Apache-2.0",
+  "displayName": "Arbling Blog"
 }
